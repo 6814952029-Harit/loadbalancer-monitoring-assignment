@@ -15,7 +15,8 @@
 ผลการทดสอบการทำงาน
 ภาพแสดงสถานะระบบตอนปกติ (Online)
 Server Online
-
+<img width="1919" height="1079" alt="dashboard-online" src="https://github.com/user-attachments/assets/1fd39542-e5be-46c5-82b3-4468ffa63e03" />
 
 ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
 Server Offline ```
+<img width="1919" height="1079" alt="dashboard-offline" src="https://github.com/user-attachments/assets/89058314-516d-4664-8cc5-a90754298623" />
